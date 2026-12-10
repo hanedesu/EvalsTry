@@ -1,0 +1,17 @@
+{
+  "evalName": "checklist-skill",
+  "evalFilePath": "C:\\workspace\\EvalsTry\\evals\\eval-sample-cli\\checklist.eval.yaml",
+  "variant": "main",
+  "stimulusName": "work-memo-to-checklist",
+  "trialId": "C:\\workspace\\EvalsTry\\evals\\eval-sample-cli\\checklist.eval.yaml::main::gpt-6-luna::work-memo-to-checklist::trial-2",
+  "executorName": "copilot-sdk",
+  "model": "gpt-6-luna",
+  "trialIndex": 2,
+  "startedAt": "2026-12-08T07:20:54.932Z",
+  "status": "success",
+  "trajectoryId": "ebd33073-84d2-4dc2-aa12-0742795c328f",
+  "executorSessionId": "ae8c9064-a087-496f-987e-3803ed1f583f",
+  "completedAt": "2026-12-08T07:21:15.060Z",
+  "logSource": "native",
+  "eventsPath": "C:\\workspace\\EvalsTry\\vally-results\\2026-12-08T07-20-35-891Z\\checklist-skill\\work-memo-to-checklist\\gpt-6-luna\\2\\events.jsonl"
+}

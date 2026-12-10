@@ -1,0 +1,45 @@
+name: checklist-skill
+description: 作業メモからのチェックリスト作成とスキルの自動起動を評価する。
+defaults:
+  executor: copilot-sdk
+  model: gpt-6-luna
+  judge_model: gpt-6-luna
+  runs: 3
+  timeout: 2m
+agent_environment:
+  skills:
+    - ../../.github/skills/eval-sample
+  files:
+    - src: fixtures/checklist/memo.md
+      dest: memo.md
+grading_environment:
+  files:
+    - src: golden-checklist.md
+      dest: .vally-grading/golden-checklist.md
+stimuli:
+  - name: work-memo-to-checklist
+    prompt: ${EXECUTOR_PROMPT}
+    rubric:
+      - 正解の4項目と生成された未完了チェック項目が1対1で対応する。言い換えや順序の違いは許容する。
+      - 各項目で正解に明記された担当者と優先度が保持され、記載のない情報は追加されていない。
+    graders:
+      - type: skill-invocation
+        name: checklist-skill-activated
+        config:
+          required: [eval-sample]
+      - type: file-matches
+        name: markdown-checkbox
+        config:
+          path: checklist.md
+          pattern: '(?:^|\r?\n)[ \t]*- \[ \] \S'
+      - type: prompt
+        name: checklist-quality
+        config:
+          prompt: ${JUDGE_PROMPT}
+          scoring: binary
+          threshold: 1
+          evidence:
+            - source: repo
+              include:
+                - checklist.md
+                - .vally-grading/golden-checklist.md

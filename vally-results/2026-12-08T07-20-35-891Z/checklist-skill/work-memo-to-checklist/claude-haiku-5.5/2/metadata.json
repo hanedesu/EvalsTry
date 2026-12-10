@@ -1,0 +1,17 @@
+{
+  "evalName": "checklist-skill",
+  "evalFilePath": "C:\\workspace\\EvalsTry\\evals\\eval-sample-cli\\checklist.eval.yaml",
+  "variant": "main",
+  "stimulusName": "work-memo-to-checklist",
+  "trialId": "C:\\workspace\\EvalsTry\\evals\\eval-sample-cli\\checklist.eval.yaml::main::claude-haiku-5.5::work-memo-to-checklist::trial-2",
+  "executorName": "copilot-sdk",
+  "model": "claude-haiku-5.5",
+  "trialIndex": 2,
+  "startedAt": "2026-12-08T07:20:36.120Z",
+  "status": "success",
+  "trajectoryId": "8699f80c-e8ec-436f-8b96-568a03fffd5f",
+  "executorSessionId": "f42492a5-53ec-4b57-b931-5689f2690b48",
+  "completedAt": "2026-12-08T07:20:54.912Z",
+  "logSource": "native",
+  "eventsPath": "C:\\workspace\\EvalsTry\\vally-results\\2026-12-08T07-20-35-891Z\\checklist-skill\\work-memo-to-checklist\\claude-haiku-5.5\\2\\events.jsonl"
+}
